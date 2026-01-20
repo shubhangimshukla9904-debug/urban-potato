@@ -1,0 +1,1 @@
+# Full app code already provided in chat; paste here if editing manually
